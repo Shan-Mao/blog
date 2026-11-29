@@ -60,6 +60,11 @@ tools:
     description: 山猫的动态app
     icon: https://img.shanmao.icu/icon/world-app-icon-1024.png
 
+  - name: ASCA
+    url: https://asca.shanmao.icu/
+    category: shanmao
+    description: ASCA 网页互动
+
   # ---------- 下载 工具 ----------
   - name: X
     url: https://savetwitter.net/zh-cn3
@@ -74,7 +79,7 @@ tools:
     icon: https://img.shanmao.icu/icon/tiktok.ico
 
   - name: YouTube
-    url: https://www.tapsave.net/zh/youtube/
+    url: https://parsedock.kitt.tools/youtube
     category: download
     description: 油管视频下载
     icon: https://img.shanmao.icu/icon/YouTube.png
@@ -85,10 +90,10 @@ tools:
     description: Pinterest视频下载
     icon: https://img.shanmao.icu/icon/Pinterest.png
 
-  - name: 占位
-    url: 占位
+  - name: More
+    url: https://parsedock.kitt.tools/
     category: download
-    description: 占位
+    description: 更多支持的下载
 
   # ---------- 工具 ----------
   - name: 占位
