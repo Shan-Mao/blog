@@ -104,13 +104,13 @@ tools:
   # ---------- 工具 ----------
   - name: 占位
     url: 占位
-    category: download
+    category: zhanwei
     description: 占位
 
   # ---------- 工具 ----------
   - name: 占位
     url: 占位
-    category: download
+    category: zhanwei
     description: 占位
 
   # ---------- 在线服务 ----------
