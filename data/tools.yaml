@@ -69,7 +69,13 @@ tools:
   - name: X
     url: https://savetwitter.net/zh-cn3
     category: download
-    description: 推特视频、GIF下载
+    description: 推特视频下载
+    icon: https://img.shanmao.icu/icon/x.png
+
+  - name: X-GIF
+    url: https://x-gif.party/zh/
+    category: download
+    description: 推特GIF下载
     icon: https://img.shanmao.icu/icon/x.png
 
   - name: tiktok
