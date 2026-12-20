@@ -48,7 +48,7 @@ site:
 #      desc: 一句话简介
 # ------------------------------------------------------------
 links:
-  - name: Rinty 雨屋
+  - name: Rinty 雨屋 X
     url: https://rinty.xyz/
     avatar: https://rinty.xyz/upload/897409385.jpg
     desc: 开发者，爱聊天，哈几米，写博客
@@ -74,7 +74,7 @@ links:
 
   - name: Linlinli's Blog
     url: https://blog.linlinli.top/
-    avatar: https://blog.linlinli.top/favicon/favicon.svg
+    avatar: https://blog.linlinli.top/images/avatar.avif
     desc: 林林梨的个人博客，分享技术与生活
 
   - name: LC的网站
