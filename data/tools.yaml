@@ -55,10 +55,10 @@ categories:
 tools:
   # ---------- 工具 ----------
   - name: world-app
-    url: https://wapp.shanmao.icu/
+    url: https://hub.shanmao.icu/
     category: shanmao
     description: 山猫的动态app
-    icon: https://img.shanmao.icu/icon/world-app-icon-1024.png
+    icon: https://hub.shanmao.icu/assets/logo.svg?v=4
 
   - name: ASCA
     url: https://asca.shanmao.icu/
